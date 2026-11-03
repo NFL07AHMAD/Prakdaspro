@@ -46,6 +46,11 @@ untuk n positif. Jangan menjalankan versi tersebut; jika terlanjur berjalan, hen
 program dengan menekan Ctrl + C pada terminal.
 ##### Jawab:
 
+1. Karakter * yang tercetak adalah 6, karena counter dimulai dari 0 sampai 5 yaitu 6 kali loop
+2. Perulangan akan dijalankan sebanyak 4 kali karena pada saat perulangan i = 5 kondisi akan menghasilkan nilai false
+3. Kode tersebut tidak akan menghasilkan output karena i dimulai dari 2 dan update dengan ditambah 2 maka hasilnya akan selalu genap padahal output ketika i ganjil
+4. Karena nilai i menjauhi nilai n yang diharapkan sehingga i dan n tidak pernah bertemu yang mengakibatkan look berjalan terus menerus
+
 
 ### 2.2 Percobaan 2: Pola Bintang Persegi Panjang (Nested FOR)
 
@@ -69,6 +74,12 @@ kolom, inner menggunakan baris)? Gunakan baris = 3 dan kolom = 6 untuk menjelask
 5. Modifikasi program agar karakter yang dicetak adalah `#`, lalu commit dan push perubahan
 ke GitHub.
 
+##### Jawab
+1. fungsi variable i adalah sebagai jumlah baris dalam program dan variabel j adalah sebagai jumlah kolom dalam program
+2. outer loop akan berjalan sebanyak 4 kali dan inner loop sebanyak 7 kali dan print("*") akan berjalan 7 kali
+3. maka outer akan berjalan sebanyak 6 kali dan inner akan berjalan sebanyak 3 kali
+4. maka karakter akan output terus dalam satu baris sampai loop selesai
+
 ### 2.3 Percobaan 3: Debugging Bintang Segitiga – Nested WHILE
 
 #### 2.3.1 Kode Program
@@ -89,6 +100,11 @@ menghasilkan pola segitiga bertingkat.
 setiap iterasi outer loop? Apa yang terjadi jika j tidak di-reset?
 3. Jelaskan perubahan inisialisasi, kondisi, dan perubahan nilai (update) pada outer loop
 yang diperlukan untuk membentuk segitiga terbalik.
+
+###### Jawab
+1. Ketidaksesuaian output yang pertama adalah karakter * output dalam satu baris, perbaikan yang diperlukan adalah memasukkan kode `System.out.println()` setelah inner loop selesai. Ketidaksesuaian output kedua adalah terdapat 1 baris kosong di awal setelah input, perbaikannya adalah dengan mengubah inisialisasi variable `i` dan `j` dengan nilai 1 
+2. Variabel i berfungsi sebagai jumlah tingkat atau tinggi dari segitiga sedangkan j berfungsi sebagai panjang dari alas. Nilai j diinisialisasi kembali ke 0 agar kondisi pada inner while bisa berjalan jika tidak di reset maka inner while tidak berjalan pada outer loop setelah loop pertama 
+3. Inisialisasi yang dirubah adalah variabel j menjadi bernilai n (`j = n`). Kondisi yang diubah adalah kondisi pada inner while menjadi `j >= i`. Update yang diubah adalah variabel j menjadi `j--`
 
 ### 2.4 Percobaan 4: Studi Kasus Nilai Tugas Proyek Kelompok
 
@@ -112,6 +128,16 @@ menggunakan pembagian dua bilangan bulat? Berikan contoh nilai.
 membuat hasil salah apabila nilai awalnya 0.
 5. Program ini memiliki tiga tingkat perulangan. Sebutkan masing-masing jenis perulangan
 beserta perannya.
+
+##### Jawab 
+
+1. Karena totalNilai digunakan untuk output rata rata nilai setiap loop kelompok, sedangkan rata tertinggi digunakan untuk membandingkan nilai setiap loop
+2. Total jumlah dijalankannya for untuk 3 kelompok dan 2 penilai adalah 6 kali
+3. Program akan tetap berjalan, contoh nilai 92 dan 82 akan menghasilkan 87.0
+4. Karena rata rata bernilai 0 itu valid. Jika nilai awalnya adalah 0 maka input 0 tidak akan bekerja pada kondisi rataTertinggi
+5. Tingkat pertama = WHILE berfungsi untuk melakukan perulangan pada jumlah kelompok.  
+    Tingkat kedua = FOR berfungsi untuk melakukan pengulangan input berdasarkan pada jumlah penilai  
+    Tingak ketiga = DO-WHILE berfungsi sebagai validator nilai agar nilai positif dan dibawah 100.
 
 ## 3: TUGAS
 

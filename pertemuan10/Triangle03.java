@@ -10,20 +10,20 @@ public class Triangle03 {
 
     System.out.print("Masukkan nilai n = ");
     int n = sc.nextInt();
-    int i = 0;
+    int i = 1;
     while (i <= n) {
-      int j = 0;
-      while (j < i) {
+      int j = 1;
+      while (j <= i) {
         System.out.print("*");
         j++;
       }
       System.out.println();
       i++;
     }
-    i = 0;
+    i = 1;
     while (i <= n) {
       int j = n;
-      while (j > i) {
+      while (j >= i) {
         System.out.print("*");
         j--;
       }
