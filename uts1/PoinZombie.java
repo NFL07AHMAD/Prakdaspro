@@ -1,3 +1,4 @@
+
 // Nama: Ahmad Naufal Febriansyah
 // Kelas: TI - 1D
 // Absen: 03
@@ -22,7 +23,7 @@ public class PoinZombie {
     kill = sc.nextInt();
 
     if (mode.equalsIgnoreCase("siang")) {
-      koinDasar = 10 * kill; //perhitungan koin per kill
+      koinDasar = 10 * kill; // perhitungan koin per kill
       if (kill <= 10 && kill >= 0) {
         bonus = 0;
       } else if (kill > 10 && kill <= 25) {
@@ -32,7 +33,7 @@ public class PoinZombie {
       } else {
         System.out.println("Jumlah kill harus lebih dari -1");
       }
-    } else if (mode.equalsIgnoreCase("malam")){
+    } else if (mode.equalsIgnoreCase("malam")) {
       koinDasar = 15 * kill;
       if (kill <= 10 && kill > 0) {
         bonus = 0;
@@ -40,8 +41,8 @@ public class PoinZombie {
         bonus = 0.15;
       } else if (kill >= 26 && kill <= 40) {
         bonus = 0.3;
-      } else if (kill > 40){
-        bonusTrofi = 100; //Penambahan 100 koin
+      } else if (kill > 40) {
+        bonusTrofi = 100; // Penambahan 100 koin
       } else {
         System.out.println("Jumlah kill harus lebih dari -1");
       }
@@ -49,11 +50,11 @@ public class PoinZombie {
       System.out.println("Mode harus siang atau malam");
     }
 
-    totalKoin = koinDasar + (koinDasar*bonus) + bonusTrofi;
+    totalKoin = koinDasar + (koinDasar * bonus) + bonusTrofi;
 
-    System.out.println("Koin dasar : "+koinDasar);
-    System.out.println("Bonus : "+(koinDasar*bonus)+bonusTrofi);
-    System.out.println("Total Koin : "+totalKoin);
+    System.out.println("Koin dasar : " + koinDasar);
+    System.out.println("Bonus : " + (koinDasar * bonus) + bonusTrofi);
+    System.out.println("Total Koin : " + totalKoin);
     sc.close();
   }
 }
