@@ -17,6 +17,14 @@
 
 ### Percobaan 1.
 
+#### Kode Program
+
+[Percobaan 1](./Experiment1.java)
+
+#### Hasil Running
+
+![alt](rec/exp1.gif)
+
 #### Pertanyaan
 
 1. Apa yang dimaksud dengan fungsi rekursif? Tunjukkan bagian Base Case dan Recursion Call pada fungsi faktorialRekursif() serta jelaskan kegunaan masing-masing.  
@@ -50,6 +58,14 @@
    **Jawab**: Muncul error StackOverError karena fungsi tidak pernah mencapai base case sehingga stack pada memori penuh dengan panggilan fungsi terus menerus
 
 ### Percobaan 2
+#### Kode Program
+
+[Percobaan 2](./Experiment2.java)
+
+#### Hasil Running
+
+![alt](rec/exp2.gif)
+
 
 #### Pertanyaan dan Jawaban
 
@@ -75,6 +91,15 @@
    Pada hitungPangkat(0,5) hasilnya 0 karena 0 pangkat 5 = 0
 
 ### Percobaan 3
+
+#### Kode Program
+
+[Percobaan 3](./Experiment3.java)
+
+#### Hasil Running
+
+![alt](rec/exp3.gif)
+
 
 #### Pertanyaan dan Jawaban
 
@@ -116,5 +141,8 @@
    hitungLaba(100000, 0) -> 100000, karena fungsi langsung memenuhi base case.  
    hitungLaba(100000, 1) -> 111000
 
+## TUGAS
 
-4. 
+1. [Tugas1](./Assignment1.java)
+1. [Tugas2](./Assignment2.java)
+1. [Tugas3](./Assignment3.java)

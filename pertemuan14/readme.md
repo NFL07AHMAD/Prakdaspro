@@ -18,6 +18,14 @@
 
 ### Percobaan 1
 
+#### Kode Program
+
+[Percobaan 1 - 3](./Kafe03.java)
+
+#### Hasil Running
+
+![alt](rec/exp1.gif)
+
 #### Pertanyaan
 
 1. Tidak harus, tidak ada hubungan antara parameter dan tipe data. Contoh fungsi tanpa parameter tetapi mempunyai return:
@@ -32,6 +40,14 @@
 
 ### Percobaan 2.
 
+#### Kode Program
+
+[Percobaan 1 - 3](./Kafe03.java)
+
+#### Hasil Running
+
+![alt](rec/exp1.gif)
+
 #### Pertanyaan
 
 1. Menerima suatu nilai dari luar atau fungsi lain, Saat memasukkan argumen Andi dan true pada parameter namaPelanggan dan isMember mempengaruhi output
@@ -39,6 +55,14 @@
 3. Error: `method Menu in class Kafe03 cannot be applied to given types`. Argumen yang harus dipenuhi saat memanggil fungsi adalah bertipe `String` dan `boolean`
 
 ### Percobaan 3
+
+#### Kode Program
+
+[Percobaan 1 - 3](./Kafe03.java)
+
+#### Hasil Running
+
+![alt](rec/exp1.gif)
 
 #### Pertamyaan
 

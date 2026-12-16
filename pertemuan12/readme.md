@@ -31,6 +31,8 @@
 
 #### 2.1.2. Hasil Running
 
+![ArrayBilangan](rec/ArrayBilangan03.gif)
+
 #### 2.1.3. Pertanyaan
 
 1. **Pertanyaan**: Jika isi masing-masing elemen array bil diubah dengan angka 5.0, 12867, 7.5, 2000000, apa yang
@@ -63,6 +65,8 @@ pada langkah ke-5? Kapan sebaiknya masing-masing digunakan?
 
 #### 2.2.2. Hasil Running
 
+![ArrayNilai](rec/ArrayNilai03.gif)
+
 #### 2.2.3. Pertanyaan
 
 1. **Pertanyaan**: Apa yang dimaksud dengan kondisi i < nilaiAkhir.length pada perulangan di atas?  
@@ -85,6 +89,8 @@ jumlah mahasiswa yang tidak lulus di akhir program.
 
 #### 2.3.2 Hasil Running
 
+![ArrayRataNilai](rec/ArrayRataNilai03.gif)
+
 #### 2.3.3 Pertanyaan
 
 1. **Pertanyaan**: Modifikasi kode program di atas agar dapat menampilkan banyaknya mahasiswa yang lulus, yaitu
@@ -106,6 +112,8 @@ terendah dengan benar.
 2. [SortNilai03](./SortNilai03.java)
 
 #### 2.4.2. Hasil Running
+
+![SearchNilai](rec/SearchNilai.gif)
 
 #### 2.4.3. Pertanyaan
 

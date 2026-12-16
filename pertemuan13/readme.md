@@ -20,6 +20,14 @@
 
 ### Percobaan 1.
 
+#### Kode Program
+
+[Percobaan1](./Bioskop03.java)
+
+#### Hasil Running
+
+![exp1](rec/exp1.gif)
+
 #### Pertanyaan dan Jawaban
 
 1. Apakah pengisian elemen array harus dilakukan secara berurutan mulai dari indeks ke-0? Jelaskan!
@@ -51,12 +59,28 @@
 
 ### Percobaan 2.
 
+#### Kode Program
+
+[Percobaan2](./BioskopWithScanner03.java)
+
+#### Hasil Running
+
+![exp2](rec/exp2.gif)
+
 #### Pertanyaan dan Jawaban
 
 1. Apa yang terjadi jika penonton[1] = null; lalu memanggil penonton[1].length?
    **Jawab**: Program akan mengalami NullPointerException karena baris kedua tidak lagi menunjuk ke sebuah array.
 
 ### Percobaan 3.
+
+#### Kode Program
+
+[Percobaan3](./Numbers03.java)
+
+#### Hasil Running
+
+![exp3](rec/exp3.gif)
 
 #### Pertanyaan dan Jawaban
 
@@ -67,6 +91,14 @@
    **Jawab**: Nilai default untuk elemen array bertipe int adalah 0.
 
 ### Percobaan 4.
+
+#### Kode Program
+
+[Percobaan 4](./SIAKAD03.java)
+
+#### Hasil Running
+
+![exp4](rec/exp4.gif)
 
 #### Pertanyaan dan Jawaban
 
