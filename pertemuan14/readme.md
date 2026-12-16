@@ -43,4 +43,10 @@
 #### Pertamyaan
 
 1. Parameternya adalah pilihan menu dan banyak item yang dipilih yang bertipe data integer semua. return juga bernilai int. Suatu fungsi memerlukan return jika fungsi tersebut menghasilkan nilai yang dibutuhkan fungsi main.
-2.
+
+### Percobaan 4
+
+#### Pernyataan
+
+1. arti penulisan parameter String... namaPengunjung adalah varargs yang berfungsi untuk menerima argumen yang berjumlah banyak lalu dimasukkan ke dalam array. Jumlah argumen yang bisa diisi tak terhingga. Tidak terjadi error jika fungsi dipanggil tanpa argumen.
+2. Parameter berupa varargs sama seperti membuat variable array dengan panjang sejumlah banyaknya argumen.
